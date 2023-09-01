@@ -11,7 +11,8 @@ After verifying that the interfaces were configured correctly, it was time to se
 
 I know we will use DHCP more in later labs, so I did a little more research on it. DHCP stands for Dynamic Host Configuration Protocol, and in practice is a way to automatically assign IP addresses to workstations without having to do it manually. I remember from my NET 150 class that assigning each and every IP address manually is tedious and inefficient, which is why DHCP is so useful. DHCP can be used for both IPv4 and IPv6 addresses, and can be implemented on small LANs or larger enterprise networks. Regarding the layer that it runs on, DHCP runs in the application layer of networks.
 
-Sources: https://www.techtarget.com/searchnetworking/definition/DHCP#:~:text=A%20DHCP%20server%20manages%20a,with%20the%20same%20IP%20address.
+Sources: https://www.techtarget.com/searchnetworking/definition/DHCP#:~:text=A%20DHCP%20server%20manages%20a,with%20the%20same%20IP%20address
+
 https://learn.microsoft.com/en-us/windows-server/networking/technologies/dhcp/dhcp-top
 
 
