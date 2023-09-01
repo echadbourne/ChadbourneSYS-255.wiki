@@ -18,4 +18,8 @@ https://learn.microsoft.com/en-us/windows-server/networking/technologies/dhcp/dh
 
 ## Configuring the Windows 10 Workstation
 
-[]
+Configuring the Windows 10 workstation involved setting the name of the computer to one with my name in it, making a local admin account, and manually setting the IP information of the VM.
+
+Making a local admin account involved opening up the lusrmgr.msc application, going to the users tab and right clicking to add a new user. From there I could set the username to echadbourne-loc (because elizabeth.chadbourne-loc was too long) and set the password. After that, I could right click on the new user and make it an administrator.
+
+After that, it was time to set the IP information for the Windows 10 workstation. This took me some time to figure out how to do, but in the end I went to the ethernet connection in the settings, selected "change adapter options," right clicked the ethernet connection and selected "properties," and then "configure." From there I was able to change the IP information for the workstation to have an IP address of 10.0.5.100/24 with a preferred DNS server of 10.0.5.2.
