@@ -1,6 +1,6 @@
 The objective of this lab was to set up the virtual environment that we would be using for the rest of class. This involved setting the network information of a firewall and a Windows 10 workstation, including both physically cabling these devices as well as configuring the IP information of both so the Windows 10 workstation could "talk" to the Wide Area Network (WAN). In addition, some configuring of the firewall needed to be done to allow this connection.
 
-#Configuring the Firewall
+## Configuring the Firewall
 
 Setting up the firewall started with physically cabling it correctly, so that the first network adapter was connected to the WAN and the second was connected to the LAN. In the virtual environment, this involved changing the appropriate drop down menus. Once that was complete, I was able to turn on the firewall. Surprisingly, it did not ask for me to log in, but once it was fully booted up I could start setting the IP information for each of the network adapters so that the firewall knew which one was the WAN and which one was the LAN, and how to route communication between the two.
 
@@ -15,5 +15,5 @@ Sources: https://www.techtarget.com/searchnetworking/definition/DHCP#:~:text=A%2
 https://learn.microsoft.com/en-us/windows-server/networking/technologies/dhcp/dhcp-top
 
 
-#Configuring the Windows 10 Workstation
+##Configuring the Windows 10 Workstation
 
