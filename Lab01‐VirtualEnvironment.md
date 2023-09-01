@@ -1,1 +1,18 @@
-[]
+The objective of this lab was to set up the virtual environment that we would be using for the rest of class. This involved setting the network information of a firewall and a Windows 10 workstation, including both physically cabling these devices as well as configuring the IP information of both so the Windows 10 workstation could "talk" to the Wide Area Network (WAN). In addition, some configuring of the firewall needed to be done to allow this connection.
+
+#Configuring the Firewall
+Setting up the firewall started with physically cabling it correctly, so that the first network adapter was connected to the WAN and the second was connected to the LAN. In the virtual environment, this involved changing the appropriate drop down menus. Once that was complete, I was able to turn on the firewall. Surprisingly, it did not ask for me to log in, but once it was fully booted up I could start setting the IP information for each of the network adapters so that the firewall knew which one was the WAN and which one was the LAN, and how to route communication between the two.
+
+
+This started with assigning the correct interfaces to the correct ports. The WAN interface needed to be em0, and the LAN interface needed to be em1. While it was already set up this way, I went through the prompts to do it anyway so I would be familiar with the process incase I needed to do it again later. During this process I also double checked that the MAC addresses of each network adapter matched what I assumed were the WAN and LAN ports. They did. 
+
+After verifying that the interfaces were configured correctly, it was time to set up the IP addresses. For this bit I just followed the prompts after selecting "2" to set the interfaces' IP addresses. We did not use DHCP, or any form of IPv6 addresses. The WAN upstream gateway was set to 10.0.17.2/24, and the WAN address was set to one that was assigned to me, 10.0.17.102/24. Similarly, the LAN address was set to 10.0.5.2/24, and no upstream gateway is needed.
+
+I know we will use DHCP more in later labs, so I did a little more research on it. DHCP stands for Dynamic Host Configuration Protocol, and in practice is a way to automatically assign IP addresses to workstations without having to do it manually. I remember from my NET 150 class that assigning each and every IP address manually is tedious and inefficient, which is why DHCP is so useful. DHCP can be used for both IPv4 and IPv6 addresses, and can be implemented on small LANs or larger enterprise networks. Regarding the layer that it runs on, DHCP runs in the application layer of networks.
+
+Sources: https://www.techtarget.com/searchnetworking/definition/DHCP#:~:text=A%20DHCP%20server%20manages%20a,with%20the%20same%20IP%20address.
+https://learn.microsoft.com/en-us/windows-server/networking/technologies/dhcp/dhcp-top
+
+
+#Configuring the Windows 10 Workstation
+
