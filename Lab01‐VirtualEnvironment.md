@@ -35,3 +35,10 @@ Sources: https://www.techtarget.com/searchnetworking/definition/DHCP#:~:text=A%2
 
 https://learn.microsoft.com/en-us/windows-server/networking/technologies/dhcp/dhcp-top
 
+### 2
+
+[]
+
+### 3
+
+[]
