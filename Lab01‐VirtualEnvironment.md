@@ -37,8 +37,12 @@ https://learn.microsoft.com/en-us/windows-server/networking/technologies/dhcp/dh
 
 ### Firewall
 
-[]
+Since I have not worked much with firewalls, I decided to do a bit more research on them and their uses. I found that firewalls can be either hardware or software, which is really interesting, because it allows them to be more versatile. In addition, the basic function of a firewall is to block certain network traffic from entering a network, which can be either a home network or an enterprise one. Firewalls can do this by blocking data "...from certain locations (i.e., computer network addresses), applications, or ports while allowing relevant and necessary data through." (CISA.gov). It's great to know how versatile this tool can be to protect various networks.
+
+Source: https://www.cisa.gov/news-events/news/understanding-firewalls-home-and-small-office-use
 
 ### GUI
 
-[]
+Finally, I wanted to look a little more at the history of the GUI. According to Britannica, a GUI (or Graphical User Interface) is "a computer program that enables a person to communicate with a computer through the use of symbols, visual metaphors, and pointing devices." (Britannica.com). It's history is a little scattered, since it seemed to mostly evolve over time. There was not one person or one single point in time that resulted in the creation of the GUI and its modern-day use in computers. It started with a paper by theorist Vannevar Bush, who believed that people would one day interact with a device (much like a computer) by giving it various inputs with levers and buttons, and getting back information. This inspired various other innovators to work on creating this theory reality. Eventually the idea made it to the Palo Alto Research Center (PARC) owned by Xerox, which created a very early virtual desktop. This later inspired the first Apple GUI in the Macintosh. The GUI has continued to evolve since then, and will continue to evolve in the future. At it's most basic, a GUI is simply an easier way to communicate with a device, which is how we used in this lab, but more complicated GUIs tend to come with more complicated machines, like phones and laptops.
+
+Source: https://www.britannica.com/technology/graphical-user-interface
