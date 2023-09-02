@@ -9,13 +9,6 @@ This started with assigning the correct interfaces to the correct ports. The WAN
 
 After verifying that the interfaces were configured correctly, it was time to set up the IP addresses. For this bit I just followed the prompts after selecting "2" to set the interfaces' IP addresses. We did not use DHCP, or any form of IPv6 addresses. The WAN upstream gateway was set to 10.0.17.2/24, and the WAN address was set to one that was assigned to me, 10.0.17.102/24. Similarly, the LAN address was set to 10.0.5.2/24, and no upstream gateway is needed.
 
-I know we will use DHCP more in later labs, so I did a little more research on it. DHCP stands for Dynamic Host Configuration Protocol, and in practice is a way to automatically assign IP addresses to workstations without having to do it manually. I remember from my NET 150 class that assigning each and every IP address manually is tedious and inefficient, which is why DHCP is so useful. DHCP can be used for both IPv4 and IPv6 addresses, and can be implemented on small LANs or larger enterprise networks. Regarding the layer that it runs on, DHCP runs in the application layer of networks.
-
-Sources: https://www.techtarget.com/searchnetworking/definition/DHCP#:~:text=A%20DHCP%20server%20manages%20a,with%20the%20same%20IP%20address
-
-https://learn.microsoft.com/en-us/windows-server/networking/technologies/dhcp/dhcp-top
-
-
 ## Configuring the Windows 10 Workstation
 
 Configuring the Windows 10 workstation involved setting the name of the computer to one with my name in it, making a local admin account, and manually setting the IP information of the VM.
@@ -31,3 +24,14 @@ After the Windows 10 Workstation was set up, I needed to go back to the firewall
 I and some of my friends who I was working with did have some trouble getting the IP address of the firewall to work in the Windows 10 workstation. While I don't know what my problem was (since it did eventually work, and I don't recall changing anything) this seemed to mostly be an issue with IP addressing in either the workstation or the firewall. Generally the issue occurred when the upstream gateway or the local IP addresses were configured wrong.
 
 After finishing the firewall setup, I was able to test the connection from the Windows 10 workstation, and it all worked as intended.
+
+## Expanding on Technical Terms
+
+### DHCP
+
+I know we will use DHCP more in later labs, so I did a little more research on it. DHCP stands for Dynamic Host Configuration Protocol, and in practice is a way to automatically assign IP addresses to workstations without having to do it manually. I remember from my NET 150 class that assigning each and every IP address manually is tedious and inefficient, which is why DHCP is so useful. DHCP can be used for both IPv4 and IPv6 addresses, and can be implemented on small LANs or larger enterprise networks. Regarding the layer that it runs on, DHCP runs in the application layer of networks.
+
+Sources: https://www.techtarget.com/searchnetworking/definition/DHCP#:~:text=A%20DHCP%20server%20manages%20a,with%20the%20same%20IP%20address
+
+https://learn.microsoft.com/en-us/windows-server/networking/technologies/dhcp/dhcp-top
+
