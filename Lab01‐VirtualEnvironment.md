@@ -23,3 +23,11 @@ Configuring the Windows 10 workstation involved setting the name of the computer
 Making a local admin account involved opening up the lusrmgr.msc application, going to the users tab and right clicking to add a new user. From there I could set the username to echadbourne-loc (because elizabeth.chadbourne-loc was too long) and set the password. After that, I could right click on the new user and make it an administrator.
 
 After that, it was time to set the IP information for the Windows 10 workstation. This took me some time to figure out how to do, but in the end I went to the ethernet connection in the settings, selected "change adapter options," right clicked the ethernet connection and selected "properties," and then click on the IPv4 box and once more select "properties." From there I was able to change the IP information for the workstation to have an IP address of 10.0.5.100/24 with a preferred DNS server of 10.0.5.2.
+
+## Finishing the Firewall Configuration
+
+After the Windows 10 Workstation was set up, I needed to go back to the firewall and actually finish setting up the connection. This involved going to the LAN IP address of the firewall in the browser of the Windows 10 workstation to bring up the firewall's GUI. I set the name of the firewall to fw01-elizabeth, the domain to elizabeth.local, and the primary DNS server to 8.8.8.8, and followed the prompts to the end of the setup (changing settings when indicated in the lab). At the end I set up a new admin password.
+
+I and some of my friends who I was working with did have some trouble getting the IP address of the firewall to work in the Windows 10 workstation. While I don't know what my problem was (since it did eventually work, and I don't recall changing anything) this seemed to mostly be an issue with IP addressing in either the workstation or the firewall. Generally the issue occurred when the upstream gateway or the local IP addresses were configured wrong.
+
+After finishing the firewall setup, I was able to test the connection from the Windows 10 workstation, and it all worked as intended.
