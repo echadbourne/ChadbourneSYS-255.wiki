@@ -50,6 +50,8 @@ Source: https://www.cloudflare.com/learning/dns/what-is-dns/
 
 ### Active Directory Forest
 
-I wanted to do some more research on this since I had never heard this term before. 
+I wanted to do some more research on this since I had never heard this term before. Varonis.com said that a forest is the "top most logical container in an Active Directory configuration that contains domains, users, computers, and group policies." (Paragraph 1). Now the way I understand this is that a forest is bigger than a domain, and can be used to not only manage multiple domains, but also all of the stuff the domains themselves manage like domain users and their privileges, and the computers that are a part of each domain.
+
+I understand more now why the Server Manager software had us make a new "forest" for our domain, because it needed a way to manage that domain without just _being_ the domain. It needed to be above it in the hierarchy. That is how I understand it anyway.
 
 Source: https://www.varonis.com/blog/active-directory-forest
