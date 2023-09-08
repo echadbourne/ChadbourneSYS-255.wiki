@@ -33,3 +33,12 @@ Getting wks01 to join elizabeth.local started by setting the DNS server IP addre
 ### Adding to the domain
 
 In the system properties of wks01 (where you would normally change the name) you can also add it to a domain. From there I could add it to elizabeth.local and use my Domain Admin credentials to confirm the new addition, and it was in and working! I was later able to test that the domain worked by signing in to wks01 with both sets of elizabeth.local credentials.
+
+## Extra Research
+
+### Active Directory
+[]
+
+### DNS
+
+[]
