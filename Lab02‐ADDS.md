@@ -37,8 +37,19 @@ In the system properties of wks01 (where you would normally change the name) you
 ## Extra Research
 
 ### Active Directory
-[]
+
+An Active Directory is an organizational system or structure that stores information on a network to be later recalled. There are a number of services that fall under an Active Directory, such as Active Directory Domain Services, or AD DS (I was wondering what those letters actually stood for; I couldn't remember if we covered it in the lecture in class). AD DS specifically stores information relating to people and accounts, such as names and usernames, passwords, phone numbers, privileges on the domain, and more. In my experience they are generally used in enterprise networks for businesses and institutions (like Champlain College) in order to manage user permissions and computer labs or workstations.
+
+Source: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/virtual-dc/active-directory-domain-services-overview
 
 ### DNS
 
-[]
+Simply put, DNS is a process for putting an IP address (the kind of name computers understand) to a given hostname, such as champlain.edu or youtube.com. The 4 servers used in resolving (or finding the correct name for) a hostname are the DNS recursor, the Root nameserver, the Top Level Domain (TLD) nameserver, and the Authoritative nameserver. A query goes up through the heirarchy to find the correct IP address for it's hostname to connect to.
+
+Source: https://www.cloudflare.com/learning/dns/what-is-dns/
+
+### Active Directory Forest
+
+I wanted to do some more research on this since I had never heard this term before. 
+
+Source: https://www.varonis.com/blog/active-directory-forest
