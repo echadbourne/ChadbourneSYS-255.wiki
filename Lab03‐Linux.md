@@ -26,3 +26,15 @@ Another note, in order to run commands as a "sudo" (switch user do, switches use
 ### Networking Test
 
 After getting everything set up it was necessary to double check that the device could ping other devices and a website, so I checked and was able to successfully ping google.com, ad01-elizabeth, and fw01-elizabeth.
+
+### DNS
+
+I then needed to add dhcp01-elizabeth as a record in the DNS server, which I did using the same method as last week. This created both an "A" record and a "PTR" record. Pinging dhcp01-elizabeth from wks01-elizabeth proved that this DNS record addition was sucessful and dhcp has a record.
+
+## Remote Access from WKS01
+
+Next I needed to verify that I could remote into dhcp01 from anywhere else in the LAN. To do this I could use the command `ssh [username]@[hostname]`, which in this case shows as follows:
+
+`ssh elizabeth.chadbourne@dhcp01-elizabeth`
+
+It asked me for my password, then I was logged in! I did initially have some trouble with this bit since I was not understanding how the format for the ssh command worked, but I eventually figured out it was [username]@[hostname]
