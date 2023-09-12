@@ -38,3 +38,11 @@ Next I needed to verify that I could remote into dhcp01 from anywhere else in th
 `ssh elizabeth.chadbourne@dhcp01-elizabeth`
 
 It asked me for my password, then I was logged in! I did initially have some trouble with this bit since I was not understanding how the format for the ssh command worked, but I eventually figured out it was [username]@[hostname]
+
+Useful commands and what they do:
+ - `pwd` - present working directory
+ - `cd` - change directory, ex `cd /home`
+ - `ls` - list the contents of the directory you are currently in
+ - `cd ..` - navigate to the parent directory
+ - `ls -l` - show a more detailed list of files in the current directory?
+ - `man hier` - shows the manual page that indicates what each directory in the file hierarchy is for
