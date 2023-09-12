@@ -22,3 +22,7 @@ And finally, I added this new user to the admin (or wheel) account group:
 Another note, in order to run commands as a "sudo" (switch user do, switches user to root) you would need to do this once logged into the named user account (not the root account):
 
 `sudo -i` and enter password
+
+### Networking Test
+
+After getting everything set up it was necessary to double check that the device could ping other devices and a website, so I checked and was able to successfully ping google.com, ad01-elizabeth, and fw01-elizabeth.
