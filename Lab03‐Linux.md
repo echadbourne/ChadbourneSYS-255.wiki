@@ -46,3 +46,5 @@ Useful commands and what they do:
  - `cd ..` - navigate to the parent directory
  - `ls -l` - show a more detailed list of files in the current directory?
  - `man hier` - shows the manual page that indicates what each directory in the file hierarchy is for
+ - `cd ~` - go to the home directory
+ - `mkdir [name]` - makes a directory with that name in the current directory
