@@ -48,3 +48,4 @@ Useful commands and what they do:
  - `man hier` - shows the manual page that indicates what each directory in the file hierarchy is for
  - `cd ~` - go to the home directory
  - `mkdir [name]` - makes a directory with that name in the current directory
+ - `groups` - shows the groups the user is a part of
