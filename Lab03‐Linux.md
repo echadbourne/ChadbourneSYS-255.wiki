@@ -19,3 +19,6 @@ And finally, I added this new user to the admin (or wheel) account group:
 `usermod -aG wheel elizabeth.chadbourne`
  - (this literally means, usermod, append to Group wheel)
 
+Another note, in order to run commands as a "sudo" (switch user do, switches user to root) you would need to do this once logged into the named user account (not the root account):
+
+`sudo -i` and enter password
