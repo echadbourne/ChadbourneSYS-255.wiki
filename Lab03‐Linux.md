@@ -1,3 +1,3 @@
 ## Prep
 
-[]
+As with any new box...
