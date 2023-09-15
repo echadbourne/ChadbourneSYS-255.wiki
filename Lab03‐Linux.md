@@ -71,6 +71,8 @@ Ex. `grep blue notepad.txt` for finding the word "blue" in notepad.txt
 
 ### Head command
 `head [option] [file]` - allows you to view the first 10 lines of a text
+ - Might be useful if you are looking for a particular file and just want to get a glimpse at it, or if you just need data that is specified at the beginning of the file
+ - I wanted to look into this one some more since we used it in another part of the lab, I know it is not a "new" one but I didn't know how it worked so I wanted to include it
 
 Ex. `head note.txt` shows you the first 10 lines of note.txt
 
