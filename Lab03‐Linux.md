@@ -55,3 +55,7 @@ It asked me for my password, then I was logged in! I did initially have some tro
  - `cat [file]` - view a file
  - `history -c` - used to clear the entire contents of the bash history file
  - `history -d [line number]` - used to delete a particular entry in the bash history file
+
+## 3 New Linux Commands
+
+[]
