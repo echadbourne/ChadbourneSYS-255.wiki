@@ -39,7 +39,7 @@ Next I needed to verify that I could remote into dhcp01 from anywhere else in th
 
 It asked me for my password, then I was logged in! I did initially have some trouble with this bit since I was not understanding how the format for the ssh command worked, but I eventually figured out it was [username]@[hostname]
 
-Useful commands and what they do:
+### Useful commands and what they do:
  - `pwd` - present working directory
  - `cd` - change directory, ex `cd /home`
  - `ls` - list the contents of the directory you are currently in
@@ -49,3 +49,9 @@ Useful commands and what they do:
  - `cd ~` - go to the home directory
  - `mkdir [name]` - makes a directory with that name in the current directory
  - `groups` - shows the groups the user is a part of
+ - `sudo` - elevate command privileges by putting this in front of the command
+ - `history` - view the commands you have typed
+ - `history | head -n 10` - view the last 10 commands you typed
+ - `cat [file]` - view a file
+ - `history -c` - used to clear the entire contents of the bash history file
+ - `history -d [line number]` - used to delete a particular entry in the bash history file
