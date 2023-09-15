@@ -58,4 +58,23 @@ It asked me for my password, then I was logged in! I did initially have some tro
 
 ## 3 New Linux Commands
 
-[]
+### Locate Command
+`locate` - used for finding a file in a database system
+ - You can also use `-i` like so: `locate -i` to turn of case sensitivity if you don't quite remember the name
+ - I can see this being super useful if I need to find a certain file and I don't want to go looking through all of the random directories for it
+
+### Grep command
+`grep [word] [file]` - "Global regular expression print," used for finding a word in all of the texts in a specific file
+
+Ex. `grep blue notepad.txt` for finding the word "blue" in notepad.txt
+ - Seems to work kind of like Ctr + F on windows machines, I can see this being useful when looking for something in a large text file. It won't tell you exactly where the word is but will print out the lines containing the word for easier context
+
+### Head command
+`head [option] [file]` - allows you to view the first 10 lines of a text
+
+Ex. `head note.txt` shows you the first 10 lines of note.txt
+
+ Options include:
+ - `-n [number]` or `-lines [number]` prints the first [number] of lines of the text, ex `head -n 5 filename.txt`
+ - `-c` or `-bytes` prints the first customized bytes of each file
+ - `-q` or `-quiet` does not print headers that show the filename
