@@ -22,6 +22,20 @@ And finally, I added this new user to the admin (or wheel) account group:
 Another note, in order to run commands as a "sudo" (switch user do, switches user to root) you would need to do this once logged into the named user account (not the root account):
 
 `sudo -i` and enter password
+## Setting the Networking Information
+
+For this part I used the `nmtui` application to set the IP address and Netmask, Default Gateway, DNS server, Search Domain, and Hostname.
+
+You start by executing the command `nmtui` after logging into the device, which opens a GUI for setting these things. From there you can navigate the menu using 'tab,' the arrow buttons, and enter. 
+
+ - You then select "edit the connection" and the device name
+ - Change IPv4 from Auto to Manual
+ - Show the configuration
+ - Enter the information in the applicable boxes in the GUI (Make sure to enter the /24 for the IP address to indicate the netmask)
+ - Make sure there is an "X" in the "Automatically Connect" field
+ - Back out to the original GUI box that came up and select the "set the system hostname" option
+ - Enter the new hostname in the box and select OK
+ - Quit out of the GUI and double check that the modifications "stuck"
 
 ### Networking Test
 
