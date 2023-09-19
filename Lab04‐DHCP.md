@@ -35,3 +35,19 @@ Adding the dhcp service to the firewall:
 Reload by using the --reload tag: `firewall-cmd --reload`
 
 We have now added "dhcp" to the list of services allowed
+
+## Configuring WKS01 for DHCP
+
+To configure wks01 to use DHCP you go into the IPv4 properties and change both of the selections to "Obtain Automatically," this will send a request to the DHCP server for an automatically assigned IP address and DNS server.
+
+### wks01 dhcp-related commands:
+ - You can see the IP configuration with `ipconfig /all`
+ - You can drop the lease on dhcp acquired IP information with `ipconfig /release`
+ - You can get/renew dhcp ip information with `ipconfig /renew`
+
+## Other DHCP Stuff
+
+### Lease Time Commands
+*The numbers for these commands are in seconds (ie a default lease time of 60 is one minute)*
+ - `default-lease-time [time]` - sets the default lease time
+ - `max-lease-time [time]` - sets the maximum lease time
