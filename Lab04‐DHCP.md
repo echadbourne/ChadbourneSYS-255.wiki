@@ -23,3 +23,15 @@ Check it's status: `systemctl status dhcpd`
 
 !!! If you do not enable a service to start on boot it will fail when you reboot the device. To enable dhcp to start on boot use the command `systemctl enable dhcp`
 
+## Configuring the Firewall for DHCP requests
+
+`firewall-cmd --list-all` - Shows the default firewall that allows dhcpv6-client and ssh.
+
+Adding the dhcp service to the firewall:
+ - `firewall-cmd --add-service=dhcp --permanent`
+
+(The --permanent tag makes it so this new thing "sticks" after a reboot)
+
+Reload by using the --reload tag: `firewall-cmd --reload`
+
+We have now added "dhcp" to the list of services allowed
