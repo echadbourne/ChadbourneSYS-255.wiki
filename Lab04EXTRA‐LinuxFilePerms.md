@@ -17,4 +17,6 @@ After exploring the default permissions, I needed to change the /marketing direc
 `chgrp marketing /marketing` - applies the "marketing" group to the "/marketing" directory
 
 Then I needed to give write permission to the group for the directory, which I did with the following command:
- `chmod g+w`
+ `chmod g+w /marketing`
+
+Stopped at 17:29 in the video
