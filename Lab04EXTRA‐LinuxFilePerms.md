@@ -1,4 +1,4 @@
-## Making New
+## Making New and Adding to Groups
 
  - `useradd [name]` - adds a user with that username
  - `passwd [username]` - changes the password of that user
