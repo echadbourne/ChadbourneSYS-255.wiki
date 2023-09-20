@@ -5,3 +5,16 @@
  - `groupadd [name]` - makes a group with that name
  - `usermod -aG [groupname] [username]` - adds the user specified to the specified group
  - `mkdir /[name]` - makes a directory with that name
+
+### Specifics
+
+I made 3 new users, Fred, Bob, and Alice, and 2 new groups, Marketing and Management
+ - Fred and Bob are in Marketing
+ - Alice is in Management
+
+After exploring the default permissions, I needed to change the /marketing directory to be in the Marketing group. To do this I used:
+
+`chgrp marketing /marketing` - applies the "marketing" group to the "/marketing" directory
+
+Then I needed to give write permission to the group for the directory, which I did with the following command:
+ `chmod g+w`
