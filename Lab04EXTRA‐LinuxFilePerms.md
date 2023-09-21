@@ -23,16 +23,25 @@ To trim off the permissions of everyone else for this directory, I used the comm
 
 To trim the read permissions of all the files in the current directory use: `chmod o-r *`
 
-Note:
+## Specifics for Changing file and directory Permissions
+
+### Octal Permissions Table
+
  - r - 100 - 4
  - w - 010 - 2
  - x - 001 - 1
 
-600 = rw-------
+600 = rw------- 
+ - This is essentially 4+2+(0x7) because r represents 4 and w represents 2
+
 777 = rwxrwxrwx
+ - Bad Idea
+
 666 = rw-rw-rw-
+640 = rw-r-----
+ - The one I used in the lab most commonly, rw for user, r for group, nothing for everyone
 
 `chmod -v 600 [filename]` - filename permissions changed to rw-------
-`chmod u+rw,g-rwx,o-rwx [filename]` - same as previous, assuming user did not already have x perms
+ - Syntax for using the Octal numbers to change file permissions (I like this better)
 
-Stopped at 17:29 in the video
+`chmod u+rw,g-rwx,o-rwx [filename]` - same as previous, assuming user did not already have x perms
