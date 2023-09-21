@@ -6,7 +6,7 @@
  - `usermod -aG [groupname] [username]` - adds the user specified to the specified group
  - `mkdir /[name]` - makes a directory with that name
 
-### Specifics
+### Lab Notes
 
 I made 3 new users, Fred, Bob, and Alice, and 2 new groups, Marketing and Management
  - Fred and Bob are in Marketing
