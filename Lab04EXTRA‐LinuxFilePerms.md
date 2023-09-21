@@ -45,3 +45,9 @@ _**640 = rw-r-----**_
  - Syntax for using the Octal numbers to change file permissions (I like this better)
 
 `chmod u+rw,g-rwx,o-rwx [filename]` - same as previous, assuming user did not already have x perms
+
+### Useful Resources
+
+https://www.redhat.com/sysadmin/linux-file-permissions-explained
+
+https://www.redhat.com/sysadmin/manage-permissions
