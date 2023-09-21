@@ -23,4 +23,16 @@ To trim off the permissions of everyone else for this directory, I used the comm
 
 To trim the read permissions of all the files in the current directory use: `chmod o-r *`
 
+Note:
+ - r - 100 - 4
+ - w - 010 - 2
+ - x - 001 - 1
+
+600 = rw-------
+777 = rwxrwxrwx
+666 = rw-rw-rw-
+
+`chmod -v 600 [filename]` - filename permissions changed to rw-------
+`chmod u+rw,g-rwx,o-rwx` - same as previous, assuming user did not already have x perms
+
 Stopped at 17:29 in the video
