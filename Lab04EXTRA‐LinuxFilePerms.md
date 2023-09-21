@@ -46,7 +46,7 @@ _**640 = rw-r-----**_
 
 `chmod u+rw,g-rwx,o-rwx [filename]` - same as previous, assuming user did not already have x perms
 
-### Useful Resources
+## Useful Resources
 
 https://www.redhat.com/sysadmin/linux-file-permissions-explained
 
