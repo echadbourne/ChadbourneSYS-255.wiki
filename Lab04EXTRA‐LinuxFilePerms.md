@@ -19,4 +19,8 @@ After exploring the default permissions, I needed to change the /marketing direc
 Then I needed to give write permission to the group for the directory, which I did with the following command:
  `chmod g+w /marketing`
 
+To trim off the permissions of everyone else for this directory, I used the command: `chmod o-rwx /marketing` (the o means other)
+
+To trim the read permissions of all the files in the current directory use: `chmod o-r *`
+
 Stopped at 17:29 in the video
