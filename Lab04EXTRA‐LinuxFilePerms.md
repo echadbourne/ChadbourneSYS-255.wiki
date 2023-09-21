@@ -33,6 +33,6 @@ Note:
 666 = rw-rw-rw-
 
 `chmod -v 600 [filename]` - filename permissions changed to rw-------
-`chmod u+rw,g-rwx,o-rwx` - same as previous, assuming user did not already have x perms
+`chmod u+rw,g-rwx,o-rwx [filename]` - same as previous, assuming user did not already have x perms
 
 Stopped at 17:29 in the video
