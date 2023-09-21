@@ -31,14 +31,14 @@ To trim the read permissions of all the files in the current directory use: `chm
  - w - 010 - 2
  - x - 001 - 1
 
-**600 = rw------- **
+_**600 = rw-------**_
  - This is essentially 4+2+(0x7) because r represents 4 and w represents 2
 
-**777 = rwxrwxrwx**
+_**777 = rwxrwxrwx**_
  - Bad Idea
 
-**666 = rw-rw-rw-**
-**640 = rw-r-----**
+_**666 = rw-rw-rw-**_
+_**640 = rw-r-----**_
  - The one I used in the lab most commonly, rw for user, r for group, nothing for everyone
 
 `chmod -v 600 [filename]` - filename permissions changed to rw-------
