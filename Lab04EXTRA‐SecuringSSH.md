@@ -13,6 +13,6 @@ And after trying to log in via PuTTY as the root user, I got the error message "
 
 You can view the UID for all of the users in the system in the /etc/passwd file, so I ran the following command:
 
-`sudo cat /etc/ passwd`
+`sudo cat /etc/passwd`
 
 And found the UID for the root user to be 0, and the UID for my user, elizabeth.chadbourne, to be 1000. The UID is the first number that appears after the "x" in each entry
