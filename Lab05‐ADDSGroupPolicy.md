@@ -18,3 +18,14 @@ In the Group Policy Management tool to make a new Group Policy called sys255-des
 ## Nuking the Recycle Bin
 
 Right clicking and selecting "Edit" on sys255-desktop brings up the Group Policy Management Editor. There I could find the "Remove Recycle Bin Icon from Desktop" Setting and enable it, so that people in that group will not see the Recycle Bin.
+ - Check to see if it worked with `gpresult /r`
+
+## Getting Rid of Last User Login
+
+Make a new Group Policy under Computers called DisableLastLogin.
+
+In Group Policy Management Editor for DisableLastLogin find the setting "Don't Display last signed in" and enable it
+
+Force an update on the computer by running the command `gpupdate /force`
+
+Check the status of group policies with `gpresult /scope computer /r`
