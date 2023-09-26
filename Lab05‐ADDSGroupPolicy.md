@@ -14,3 +14,7 @@ NOTE: It is best practice to name groups after what they do
 ### Group Policy - User
 
 In the Group Policy Management tool to make a new Group Policy called sys255-desktop, and changed the filters so the only groups in them were "custom-desktop" and "Domain Computers." In the properties of this new GP I then changed the "Apply Group Policy" permission of the Domain Computers to Deny.
+
+## Nuking the Recycle Bin
+
+[]
