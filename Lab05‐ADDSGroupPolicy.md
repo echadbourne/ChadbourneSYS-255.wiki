@@ -25,7 +25,5 @@ Right clicking and selecting "Edit" on sys255-desktop brings up the Group Policy
 Make a new Group Policy under Computers called DisableLastLogin.
 
 In Group Policy Management Editor for DisableLastLogin find the setting "Don't Display last signed in" and enable it
-
-Force an update on the computer by running the command `gpupdate /force`
-
-Check the status of group policies with `gpresult /scope computer /r`
+ - Force an update on the computer by running the command `gpupdate /force`
+ - Check the status of group policies with `gpresult /scope computer /r`
