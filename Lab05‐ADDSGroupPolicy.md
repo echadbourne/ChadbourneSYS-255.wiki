@@ -1,0 +1,16 @@
+## Structure Creation
+
+In the "Tools" tab of Server Manager, select "Active Directory Users and Computers"
+ - Make a new OU called SYS255
+ - Under this make more OUs called "Accounts" "Computers" and "Groups"
+ - Make new users "Alice" "Bob" and "Charlie" *poster*
+
+Move wks01 to the new computers tab
+
+Make a new global security group called "custom desktop" and add the users Alice and Bob
+
+NOTE: It is best practice to name groups after what they do
+
+### Group Policy - User
+
+[]
