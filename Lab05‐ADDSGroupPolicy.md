@@ -17,4 +17,4 @@ In the Group Policy Management tool to make a new Group Policy called sys255-des
 
 ## Nuking the Recycle Bin
 
-[]
+Right clicking and selecting "Edit" on sys255-desktop brings up the Group Policy Management Editor. There I could find the "Remove Recycle Bin Icon from Desktop" Setting and enable it, so that people in that group will not see the Recycle Bin.
