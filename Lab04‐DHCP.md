@@ -52,6 +52,8 @@ To configure wks01 to use DHCP you go into the IPv4 properties and change both o
  - `default-lease-time [time]` - sets the default lease time
  - `max-lease-time [time]` - sets the maximum lease time
 
+Edit/add this in the config file under `/etc/dhcp/dhcpd.conf`
+
 ### Exploring More
 
 I didn't really know what to do for this so I decided to just start a capture and release the dhcp lease and see what the packet in wireshark looked like.
