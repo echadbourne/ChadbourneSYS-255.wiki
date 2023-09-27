@@ -6,6 +6,7 @@
 
 ### Firewall Initial Setup
 [Default Passwords](https://champlain.instructure.com/courses/2088240/pages/sys-255-default-passwords)
+
 [Lab01](https://docs.google.com/document/d/1-XcJ2gEjgBkTEluPB4NYKCjHchag2m1UZANIAqLSLMU/edit?usp=sharing)
 
 Username: admin
