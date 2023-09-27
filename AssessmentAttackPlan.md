@@ -238,7 +238,8 @@ Start by checking the status of where you are with `pwd`, `whoami`, and `hostnam
 
 *Securing SSH? [[Securing SSH Journal|Lab04EXTRASecuringSSH]]*
 
-# Phase 4
+# Phase 4 Group Policy
+*I am unsure if this is needed so I'm just gonna leave these links here*
 ## Useful Links
 
 [Lab05](https://docs.google.com/document/d/1x9crY4B8ykKc1JTd3JYN8G-cKPt9YJsb_GH1wrTxhoo/edit?usp=sharing)
