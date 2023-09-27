@@ -71,3 +71,4 @@ Password: Ch@mpl@1n!22
 *Check Connectivity for WKS01*
 *Phase 1 Complete, go take a break!*
 
+# Phase 2 - AD and DNS, DHCP
