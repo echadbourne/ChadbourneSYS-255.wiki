@@ -75,3 +75,8 @@ Password: Ch@mpl@1n!22
 *Phase 1 Complete, snapshot and go take a break!*
 
 # Phase 2 - AD and DNS, DHCP
+## P2 Useful Links
+
+[Lab 02](https://docs.google.com/document/d/1p_SAaRlDF_noFukhFArUedUR1bblM1nifSaRPDSG1tY/edit?usp=sharing)
+
+[[Lab02 Tech Journal|Lab02ADDS]]
