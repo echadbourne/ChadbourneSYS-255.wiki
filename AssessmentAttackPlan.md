@@ -211,6 +211,7 @@ Start by checking the status of where you are with `pwd`, `whoami`, and `hostnam
  - `nano /etc/dhcp/dhcpd.conf`
  - Add in the following:
 <img width="389" alt="Screenshot 2023-09-27 at 7 12 18 PM" src="https://github.com/echadbourne/Chadbourne-SYS-255/assets/122904467/08842ab6-6801-4f39-b9f6-4dbc13724dcc">
+
  - Also add in `default-lease-time 3600;` and `max-least-time 14400`
 
 ## Starting DHCP Services
