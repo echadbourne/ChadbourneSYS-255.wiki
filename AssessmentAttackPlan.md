@@ -18,4 +18,4 @@ Password: pfsense
  - em0 = WAN, Upstream Gateway is 10.0.17.2, IP address is 10.0.17.102
  - em1 = LAN, IP address is 10.0.5.2
 
-* Hostname and admin password will be set after wks01 is set up *
+*Hostname and admin password will be set after wks01 is set up*
