@@ -64,3 +64,7 @@ Password: Ch@mpl@1n!22
 3. Configure WAN Interface
  - RFC1918 Networks: Uncheck "Block private networks from entering via WAN"
 4. Set Root Password
+
+*Check Connectivity for WKS01*
+*Phase 1 Complete, go take a break!*
+
