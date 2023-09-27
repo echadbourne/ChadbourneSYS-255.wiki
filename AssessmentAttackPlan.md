@@ -9,6 +9,8 @@
 
 [Lab01](https://docs.google.com/document/d/1-XcJ2gEjgBkTEluPB4NYKCjHchag2m1UZANIAqLSLMU/edit?usp=sharing)
 
+[[Lab01 Tech Journal|Lab01-VirtualEnvironment]]
+
 Username: admin
 
 Password: pfsense
@@ -39,4 +41,18 @@ Password: Ch@mpl@1n!22
 
 [Making a new Admin Account Windows](https://docs.google.com/document/d/1mnjUIZ1UqK6Klw2ZKlOs8Gf7nMETFqud6lb-eIyD2HE/edit?usp=sharing)
 
-[]
+ - lusrmgr.msc
+ - elizabeth.chadbourne-loc (New Local Admin Account)
+ - Password never expires
+ - WKS01-ELIZABETH\Administrators
+
+*Logout and login again*
+
+4. IP Information
+ - IP address 10.0.5.100
+ - Default Gateway 10.0.5.2
+ - DNS 10.0.5.2
+
+### Finish Firewall Setup
+
+1. Go to 10.0.5.2
