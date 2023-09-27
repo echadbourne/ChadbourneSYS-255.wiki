@@ -37,4 +37,6 @@ Password: Ch@mpl@1n!22
 
 3. New Admin Account
 
+[Making a new Admin Account Windows](https://docs.google.com/document/d/1mnjUIZ1UqK6Klw2ZKlOs8Gf7nMETFqud6lb-eIyD2HE/edit?usp=sharing)
+
 []
