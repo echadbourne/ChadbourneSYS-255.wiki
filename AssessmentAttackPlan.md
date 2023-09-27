@@ -8,6 +8,8 @@
 [[Lab01 Tech Journal|Lab01VirtualEnvironment]]
 
 ## First Steps
+
+Initial Snapshot
 ### Cable all of the boxes properly
  - Firewall - Network Adapter 1 WAN, Network Adapter 2 LAN
  - Everything else LAN
@@ -69,6 +71,6 @@ Password: Ch@mpl@1n!22
 4. Set Root Password
 
 *Check Connectivity for WKS01*
-*Phase 1 Complete, go take a break!*
+*Phase 1 Complete, snapshot and go take a break!*
 
 # Phase 2 - AD and DNS, DHCP
