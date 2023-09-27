@@ -1,4 +1,20 @@
-## Phase One
-1. Cable all of the boxes properly
-> Firewall - Network Adapter 1 WAN, Network Adapter 2 LAN
-2. 
+# Phase One
+## First Steps
+### Cable all of the boxes properly
+ - Firewall - Network Adapter 1 WAN, Network Adapter 2 LAN
+ - Everything else LAN
+
+### Firewall Initial Setup
+[Default Passwords](https://champlain.instructure.com/courses/2088240/pages/sys-255-default-passwords)
+[Lab01](https://docs.google.com/document/d/1-XcJ2gEjgBkTEluPB4NYKCjHchag2m1UZANIAqLSLMU/edit?usp=sharing)
+
+Username: admin
+
+Password: pfsense
+
+1. IP Information 
+ - Steps 1 and 2 of Lab01
+ - em0 = WAN, Upstream Gateway is 10.0.17.2, IP address is 10.0.17.102
+ - em1 = LAN, IP address is 10.0.5.2
+
+* Hostname and admin password will be set after wks01 is set up *
