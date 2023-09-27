@@ -100,7 +100,7 @@ Password: Ch@mpl@1n!22
 
 *I dont think the ADDS Role needs to be installed but if needed refer to lab doc*
 
-*While stuff is installing, refer to [Phase 3 - DHCP]
+*While stuff is installing, refer to Phase 3 - DHCP*
 
 ### Promotion
 
@@ -130,6 +130,9 @@ Password: Ch@mpl@1n!22
 5. New host for wks01
  - See above
  - 10.0.5.100
+6. New host for dhcp01
+ - See above
+ - 10.0.5.3
 
 ### Create new users
 
@@ -150,4 +153,63 @@ Password: Ch@mpl@1n!22
 
 *Restart*
 
+*Phase 2 Complete, snapshot and take a break*
+
 # Phase 3 - DHCP
+## Useful Links
+
+[Lab03](https://docs.google.com/document/d/125Ow1J6dk_h_MnZB4vrpCgLh4LokoBaU-RCKISzvHsY/edit?usp=sharing)
+
+[nmtui Video](https://drive.google.com/file/d/159rkSPeDkNa1tEDCzLfifZNbSoiXVGUq/view?usp=sharing)
+
+[[Lab03 Tech Journal|Lab01Linux]]
+ - Most helpful
+
+[Lab04](https://docs.google.com/document/d/1xNNudD7ch0pSXqaX4MQz4uvHGico4nzwpXnDekzWbws/edit?usp=sharing)
+
+[[Lab04 Tech Journal|Lab04DHCP]]
+
+## Basics
+
+Username: root
+
+Password: Ch@mpl@1n!22
+
+1. Set IP information - nmtui
+ - IP address: 10.0.5.3/24
+ - Gateway: 10.0.5.2
+ - DNS: 10.0.5.5
+ - Search Domain: elizabeth.local
+ - Hostname: dhcp01-elizabeth
+ - restart the network service with `systemctl restart network`
+ - Check with `ifconfig`
+2. Change admin password
+ - `passwd root`
+3. Add a privileged user
+ - `useradd elizabeth.chadbourne`
+ - `passwd elizabeth.chadbourne` - set the password
+ - `usermod -aG wheel elizabeth.chadbourne` - Add the user to the admin group
+
+*Logout and log back in as elizabeth.chadbourne*
+
+4. Check ssh
+ - Go to wks01 and try to `ssh dhcp01-elizabeth`
+ - ping to test connectivity
+
+*If there is time, install PuTTY*
+
+## Installing DHCP Services
+
+SSH/PuTTY into dhcp01
+
+Start by checking the status of where you are with `pwd`, `whoami`, and `hostname`
+
+1. Install DHCP services
+ - `sudo yum install dhcp`
+2. Configure DHCP services
+ - elevate to root: `sudo -i`
+ - `nano /etc/dhcp/dhcpd.conf`
+ - Add in the following:
+<img width="389" alt="Screenshot 2023-09-27 at 7 12 18 PM" src="https://github.com/echadbourne/Chadbourne-SYS-255/assets/122904467/08842ab6-6801-4f39-b9f6-4dbc13724dcc">
+
+
