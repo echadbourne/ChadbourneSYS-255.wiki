@@ -12,7 +12,7 @@
  - Firewall - Network Adapter 1 WAN, Network Adapter 2 LAN
  - Everything else LAN
 
-### Firewall Initial Setup
+## Firewall Initial Setup
 
 Username: admin
 
@@ -25,7 +25,7 @@ Password: pfsense
 
 *Hostname and admin password will be set after wks01 is set up*
 
-### Windows Workstation Setup
+## Windows Workstation Setup
 
 Username: champuser
 
@@ -56,7 +56,7 @@ Password: Ch@mpl@1n!22
  - Default Gateway 10.0.5.2
  - DNS 10.0.5.2
 
-### Finish Firewall Setup
+## Finish Firewall Setup
 
 1. Go to 10.0.5.2 in a browser
  - Login is admin and pfsense
