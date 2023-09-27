@@ -9,7 +9,7 @@
 
 [Lab01](https://docs.google.com/document/d/1-XcJ2gEjgBkTEluPB4NYKCjHchag2m1UZANIAqLSLMU/edit?usp=sharing)
 
-[[Lab01 Tech Journal|Lab01-VirtualEnvironment]]
+[[Lab01 Tech Journal|Lab01VirtualEnvironment]]
 
 Username: admin
 
