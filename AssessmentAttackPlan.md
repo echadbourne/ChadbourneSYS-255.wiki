@@ -162,7 +162,7 @@ Password: Ch@mpl@1n!22
 
 [nmtui Video](https://drive.google.com/file/d/159rkSPeDkNa1tEDCzLfifZNbSoiXVGUq/view?usp=sharing)
 
-[[Lab03 Tech Journal|Lab01Linux]]
+[[Lab03 Tech Journal|Lab03Linux]]
  - Most helpful
 
 [Lab04](https://docs.google.com/document/d/1xNNudD7ch0pSXqaX4MQz4uvHGico4nzwpXnDekzWbws/edit?usp=sharing)
