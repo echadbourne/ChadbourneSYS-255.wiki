@@ -233,3 +233,13 @@ Start by checking the status of where you are with `pwd`, `whoami`, and `hostnam
 
 1. Go into the IP information for WKS01 and change both options to "Obtain automatically"
 2. Check `ipconfig` and connectivity (`ping champlain.edu`)
+
+*Take a Snapshot and walk away for a bit, Phase 3 Complete!!*
+*Securing SSH? [[Securing SSH Journal|Lab04EXTRASecuringSSH]]
+
+# Phase 4
+## Useful Links
+
+[Lab05](https://docs.google.com/document/d/1x9crY4B8ykKc1JTd3JYN8G-cKPt9YJsb_GH1wrTxhoo/edit?usp=sharing)
+
+[[Lab05 Tech Journal|Lab05ADDSGroupPolicy]]
