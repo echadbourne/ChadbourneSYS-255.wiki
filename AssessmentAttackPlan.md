@@ -100,6 +100,8 @@ Password: Ch@mpl@1n!22
 
 *I dont think the ADDS Role needs to be installed but if needed refer to lab doc*
 
+*While stuff is installing, refer to [Phase 3 - DHCP]
+
 ### Promotion
 
 *Double check that hostname is set*
@@ -147,3 +149,5 @@ Password: Ch@mpl@1n!22
 3. Use Domain Admin username and password
 
 *Restart*
+
+# Phase 3 - DHCP
