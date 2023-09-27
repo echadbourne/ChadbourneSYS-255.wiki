@@ -211,5 +211,25 @@ Start by checking the status of where you are with `pwd`, `whoami`, and `hostnam
  - `nano /etc/dhcp/dhcpd.conf`
  - Add in the following:
 <img width="389" alt="Screenshot 2023-09-27 at 7 12 18 PM" src="https://github.com/echadbourne/Chadbourne-SYS-255/assets/122904467/08842ab6-6801-4f39-b9f6-4dbc13724dcc">
+ - Also add in `default-lease-time 3600;` and `max-least-time 14400`
 
+## Starting DHCP Services
 
+1. Type the following as root:
+ - `systemctl start dhcpd`
+2. Check it's status with `systemctl status dhcpd`
+3. Enable the service to start at boot
+ - `systemctl enable dhcpd`
+
+## Configure the Firewall for DHCP
+
+1. `firewall-cmd --list-all` - List all the active services
+2. Add the ports associated with dhcp permanently
+ - `firewall-cmd --add-service=dhcp --permanent`
+ - `firewall-cmd --reload`
+ - `firewall-cmd --list-all`
+
+## Final Windows Config
+
+1. Go into the IP information for WKS01 and change both options to "Obtain automatically"
+2. Check `ipconfig` and connectivity (`ping champlain.edu`)
