@@ -235,7 +235,8 @@ Start by checking the status of where you are with `pwd`, `whoami`, and `hostnam
 2. Check `ipconfig` and connectivity (`ping champlain.edu`)
 
 *Take a Snapshot and walk away for a bit, Phase 3 Complete!!*
-*Securing SSH? [[Securing SSH Journal|Lab04EXTRASecuringSSH]]
+
+*Securing SSH? [[Securing SSH Journal|Lab04EXTRASecuringSSH]]*
 
 # Phase 4
 ## Useful Links
