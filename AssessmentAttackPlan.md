@@ -71,6 +71,7 @@ Password: Ch@mpl@1n!22
 4. Set Root Password
 
 *Check Connectivity for WKS01*
+
 *Phase 1 Complete, snapshot and go take a break!*
 
 # Phase 2 - AD and DNS, DHCP
