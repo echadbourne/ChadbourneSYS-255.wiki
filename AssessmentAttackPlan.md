@@ -55,4 +55,12 @@ Password: Ch@mpl@1n!22
 
 ### Finish Firewall Setup
 
-1. Go to 10.0.5.2
+1. Go to 10.0.5.2 in a browser
+ - Login is admin and pfsense
+2. General Information
+ - fw01-elizabeth
+ - elizabeth.local
+ - Primary DNS 8.8.8.8
+3. Configure WAN Interface
+ - RFC1918 Networks: Uncheck "Block private networks from entering via WAN"
+4. Set Root Password
