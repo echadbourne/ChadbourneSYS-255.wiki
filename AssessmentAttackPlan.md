@@ -19,3 +19,22 @@ Password: pfsense
  - em1 = LAN, IP address is 10.0.5.2
 
 *Hostname and admin password will be set after wks01 is set up*
+
+### Windows Workstation Setup
+
+Username: champuser
+
+Password: Ch@mpl@1n!22
+
+1. Change champuser password
+ - Settings > Accounts > Sign in Options
+ - Password, Change
+
+2. Hostname 
+ - Properties of "This PC"
+ - Change Settings
+ - Rename to wks01-elizabeth
+
+3. New Admin Account
+
+[]
