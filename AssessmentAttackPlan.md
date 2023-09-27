@@ -74,9 +74,76 @@ Password: Ch@mpl@1n!22
 
 *Phase 1 Complete, snapshot and go take a break!*
 
-# Phase 2 - AD and DNS, DHCP
+# Phase 2 - AD and DNS
 ## P2 Useful Links
 
 [Lab 02](https://docs.google.com/document/d/1p_SAaRlDF_noFukhFArUedUR1bblM1nifSaRPDSG1tY/edit?usp=sharing)
 
 [[Lab02 Tech Journal|Lab02ADDS]]
+
+## AD & DNS Initial Setup
+
+ - Do Product Key later
+ - Set Administrator Password
+
+1. New Local Admin account and password (see above)
+2. IP Information
+ - IP address 10.0.5.5
+ - Gateway 10.0.5.2
+ - DNS 10.0.5.2
+ - Discoverable Option: Yes
+ - UTC-5:00 Eastern Time (US and Canada)
+ 3. Computer name
+ - ad01-elizabeth
+
+*Maybe Reboot?*
+
+*I dont think the ADDS Role needs to be installed but if needed refer to lab doc*
+
+### Promotion
+
+*Double check that hostname is set*
+
+1. Create a new forest called elizabeth.local
+ - Enter a DSRM password
+ - I think everything else is default
+ 
+*Computer will reboot*
+
+### Adding a DNS Record
+
+1. Invoke DNS Manager
+ - DNS Tab, right click AD01-ELIZABETH
+2. New Reverse Lookup Zone
+ - 10.0.5
+3. New host for fw01
+ - fw01-elizabeth
+ - fw01-elizabeth.elizabeth.local
+ - 10.0.5.2
+ - Check make associated PTR record
+4. New host for ad01
+ - ad01-elizabeth
+ - ad01-elizabeth.elizabeth.local
+ - 10.0.5.5
+5. New host for wks01
+ - See above
+ - 10.0.5.100
+
+### Create new users
+
+1. Active Directory Users and Computers tool
+2. New User (Domain Admin)
+ - echadbourne-adm
+ - Add to Domain Admins group
+3. New User (Normal)
+ - echadbourne
+ - Skip addition to group
+
+## Join WKS01 to Domain
+
+1. Change DNS to 10.0.5.5
+ - Ping by hostname to check connectivity
+2. In system properties, double check the hostname and then connect to elizabeth.local
+3. Use Domain Admin username and password
+
+*Restart*
