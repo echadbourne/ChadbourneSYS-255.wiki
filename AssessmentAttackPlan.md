@@ -1,15 +1,18 @@
 # Phase One
+## P1 Useful Links
+
+[Default Passwords](https://champlain.instructure.com/courses/2088240/pages/sys-255-default-passwords)
+
+[Lab01](https://docs.google.com/document/d/1-XcJ2gEjgBkTEluPB4NYKCjHchag2m1UZANIAqLSLMU/edit?usp=sharing)
+
+[[Lab01 Tech Journal|Lab01VirtualEnvironment]]
+
 ## First Steps
 ### Cable all of the boxes properly
  - Firewall - Network Adapter 1 WAN, Network Adapter 2 LAN
  - Everything else LAN
 
 ### Firewall Initial Setup
-[Default Passwords](https://champlain.instructure.com/courses/2088240/pages/sys-255-default-passwords)
-
-[Lab01](https://docs.google.com/document/d/1-XcJ2gEjgBkTEluPB4NYKCjHchag2m1UZANIAqLSLMU/edit?usp=sharing)
-
-[[Lab01 Tech Journal|Lab01VirtualEnvironment]]
 
 Username: admin
 
