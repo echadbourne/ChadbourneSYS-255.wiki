@@ -38,4 +38,16 @@ I created the share, then changed the share permissions to allows Sales-Users Fu
 
 In order to map the S Drive to Sales-Users I had to create a new group policy called MapSales which mapped the \\fs01-elizabeth\Sales share to the drive S:. I also had to include Item Level Targeting to ensure only Sales-Users could see this.
 
+I checked and was able to see the drive mapped when logged in as Alice, and the `gpresult /r` showed the applied policy "MapSales"
+
 I referenced this Blog Post: https://www.terminalworks.com/blog/post/2017/12/28/windows-file-server-2016-map-network-drive-for-users-and-group-drive-using-gpo1
+
+## Extra Research
+
+I wanted to take some time to explore what other stuff "sconfig" did in Windows Server Core, so I booted up fs01 and just explored the tool some more.
+ - I found how to check the time zone and double-checked that it was in the same time zone as the other windows machines (it was)
+ - I had already added a new local administrator to the box, but i took note of that option
+ - Right under the Windows Update Settings there is the option to manually download and install updates. Again, I did not use it but took note of it.
+ - Under Date and Time is something called telemetry settings. I didn't know what that was so I looked it up. Its essentially the recording of diagnostic information to send to Windows if the computer runs into a problem, similar to how in humans it is for recording heart rhythms.
+
+Everything under that I understood. I know it's not much but for this section I wanted to take the time to make sure I understood sconfig for potential future labs that may require me to do something with it.
