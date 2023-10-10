@@ -1,10 +1,6 @@
 # Phase One
 ## P1 Useful Links
 
-[Default Passwords](https://champlain.instructure.com/courses/2088240/pages/sys-255-default-passwords)
-
-[Lab01](https://docs.google.com/document/d/1-XcJ2gEjgBkTEluPB4NYKCjHchag2m1UZANIAqLSLMU/edit?usp=sharing)
-
 [[Lab01 Tech Journal|Lab01VirtualEnvironment]]
 
 ## First Steps
@@ -44,8 +40,6 @@ Password: Ch@mpl@1n!22
 
 3. New Admin Account
 
-[Making a new Admin Account Windows](https://docs.google.com/document/d/1mnjUIZ1UqK6Klw2ZKlOs8Gf7nMETFqud6lb-eIyD2HE/edit?usp=sharing)
-
  - lusrmgr.msc
  - elizabeth.chadbourne-loc (New Local Admin Account)
  - Password never expires
@@ -76,8 +70,6 @@ Password: Ch@mpl@1n!22
 
 # Phase 2 - AD and DNS
 ## P2 Useful Links
-
-[Lab 02](https://docs.google.com/document/d/1p_SAaRlDF_noFukhFArUedUR1bblM1nifSaRPDSG1tY/edit?usp=sharing)
 
 [[Lab02 Tech Journal|Lab02ADDS]]
 
@@ -158,14 +150,8 @@ Password: Ch@mpl@1n!22
 # Phase 3 - DHCP
 ## Useful Links
 
-[Lab03](https://docs.google.com/document/d/125Ow1J6dk_h_MnZB4vrpCgLh4LokoBaU-RCKISzvHsY/edit?usp=sharing)
-
-[nmtui Video](https://drive.google.com/file/d/159rkSPeDkNa1tEDCzLfifZNbSoiXVGUq/view?usp=sharing)
-
 [[Lab03 Tech Journal|Lab03Linux]]
  - Most helpful
-
-[Lab04](https://docs.google.com/document/d/1xNNudD7ch0pSXqaX4MQz4uvHGico4nzwpXnDekzWbws/edit?usp=sharing)
 
 [[Lab04 Tech Journal|Lab04DHCP]]
 
@@ -242,7 +228,5 @@ Start by checking the status of where you are with `pwd`, `whoami`, and `hostnam
 # Phase 4 Group Policy
 *I am unsure if this is needed so I'm just gonna leave these links here*
 ## Useful Links
-
-[Lab05](https://docs.google.com/document/d/1x9crY4B8ykKc1JTd3JYN8G-cKPt9YJsb_GH1wrTxhoo/edit?usp=sharing)
 
 [[Lab05 Tech Journal|Lab05ADDSGroupPolicy]]
