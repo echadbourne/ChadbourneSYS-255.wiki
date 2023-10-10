@@ -40,7 +40,7 @@ In order to map the S Drive to Sales-Users I had to create a new group policy ca
 
 I checked and was able to see the drive mapped when logged in as Alice, and the `gpresult /r` showed the applied policy "MapSales"
 
-I referenced this Blog Post: https://www.terminalworks.com/blog/post/2017/12/28/windows-file-server-2016-map-network-drive-for-users-and-group-drive-using-gpo1
+I referenced a blog post called "Windows File Server 2016 | Map Network Drive for Users and Group Drive using GPO" on TerminalWorks by Asitha De Silva
 
 ## Extra Research
 
