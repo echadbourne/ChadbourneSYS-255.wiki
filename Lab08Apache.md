@@ -4,5 +4,15 @@ As with any new box I started by plugging it into the LAN, turning it on, and ch
 
 I set the IP configuration as follows:
  - IP address: 10.0.5.4
- - Gateway: 
- - DNS Server: 
+ - Gateway: 10.0.5.2
+ - DNS Server: 10.0.5.6
+
+I then disabled root ssh in the `/etc/ssh/sshd_config` file by changing PermitRootLogin from yes to no
+
+I also made a record in the AD server, and checked that everything worked.
+
+## Running Apache
+
+I installed httpd with `yum install httpd` when elevated to root
+
+I configured the firewall with 
