@@ -15,4 +15,11 @@ I also made a record in the AD server, and checked that everything worked.
 
 I installed httpd with `yum install httpd` when elevated to root
 
-I configured the firewall with 
+I configured the firewall with:
+ - `firewall-cmd --add-service=http --permanent` - allows http through the firewall
+ - `firewall-cmd --add service=https --permanent` - allows https through the firewall
+ - `firewall-cmd --reload`
+
+Then I started the service: `systemctl start httpd`
+
+To test that this was working I connected to `http://web01-elizabeth/` and I got the test page.
