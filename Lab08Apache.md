@@ -23,3 +23,5 @@ I configured the firewall with:
 Then I started the service: `systemctl start httpd`
 
 To test that this was working I connected to `http://web01-elizabeth/` and I got the test page.
+
+I removed the welcome page from `/etc/httpd/conf.d/welcome.conf` 
