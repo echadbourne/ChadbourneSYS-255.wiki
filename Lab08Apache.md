@@ -1,1 +1,1 @@
-[]
+Apache default root directory: `/var/www/html`
