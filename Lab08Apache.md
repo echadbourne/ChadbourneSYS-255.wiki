@@ -25,3 +25,17 @@ Then I started the service: `systemctl start httpd`
 To test that this was working I connected to `http://web01-elizabeth/` and I got the test page.
 
 I removed the welcome page from `/etc/httpd/conf.d/welcome.conf` 
+
+And made my own welcome message that said "Welcome to Beth's Web Server!! (please work)" and it did! This is what the `index.html` file looked like:
+
+`<!DOCTYPE html>`
+
+`<html>`
+
+`<body>`
+
+`Welcome to Beth's Web Server!`
+
+`</body>`
+
+`</html>
