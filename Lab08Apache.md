@@ -24,6 +24,8 @@ Then I started the service: `systemctl start httpd`
 
 To test that this was working I connected to `http://web01-elizabeth/` and I got the test page.
 
+## New HTML page
+
 I removed the welcome page from `/etc/httpd/conf.d/welcome.conf` 
 
 And made my own welcome message that said "Welcome to Beth's Web Server!! (please work)" and it did! This is what the `index.html` file looked like:
@@ -38,4 +40,23 @@ And made my own welcome message that said "Welcome to Beth's Web Server!! (pleas
 
 `</body>`
 
-`</html>
+`</html>`
+
+## PHP
+
+Next I had to install php with `yum install -y php` while elevated to root privileges
+
+Then I made a simple php site, however as of right now I cannot get it to work. I keep getting a 403 Forbidden error, and its only with the php file.
+
+## Joining to the Domain
+
+I had to install realmd:
+ - `sudo yum install -y realmd samba samba-common oddjob oddjob-mkhomedir sssd`
+
+Then join the server to the domain:
+ - `realm join --user=echadbourne-adm@elizabeth.local elizabeth.local`
+
+And listed the domain information for the device:
+ - `realm list`
+
+And I was able to successfully log in as a domain user
