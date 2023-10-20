@@ -48,6 +48,8 @@ Next I had to install php with `yum install -y php` while elevated to root privi
 
 Then I made a simple php site, however as of right now I cannot get it to work. I keep getting a 403 Forbidden error, and its only with the php file.
 
+Configuration filepath for the apache server: `/etc/httpd/conf/httpd.conf`
+
 ## Joining to the Domain
 
 I had to install realmd:
