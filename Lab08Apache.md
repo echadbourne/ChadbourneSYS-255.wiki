@@ -18,7 +18,7 @@ I installed httpd with `yum install httpd` when elevated to root
 I configured the firewall with:
  - `firewall-cmd --add-service=http --permanent` - allows http through the firewall
  - `firewall-cmd --add service=https --permanent` - allows https through the firewall
- - `firewall-cmd --reload`
+ - `firewall-cmd --reload` - reloads the firewall so the changes take effect
 
 Then I started the service: `systemctl start httpd`
 
@@ -55,6 +55,8 @@ I had to install realmd:
 
 Then join the server to the domain:
  - `realm join --user=echadbourne-adm@elizabeth.local elizabeth.local`
+ - Enter my domain admin password
+ - Viola!
 
 And listed the domain information for the device:
  - `realm list`
