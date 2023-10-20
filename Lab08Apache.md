@@ -50,6 +50,10 @@ Then I made a simple php site, however as of right now I cannot get it to work. 
 
 Configuration filepath for the apache server: `/etc/httpd/conf/httpd.conf`
 
+### Solution
+
+I made a new file named file.php and this seemed to work, so I'm guessing there was some sort of issue with the file being named `index.php`, because the both have the same content but one works and one doesn't.
+
 ## Joining to the Domain
 
 I had to install realmd:
