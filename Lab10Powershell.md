@@ -35,6 +35,8 @@ In order to create a new AD User named "Bobette" in the group "PowershellUsers,"
 `New-ADOrganizationalUnit -Name "PowershellUsers" -Path "DC=elizabeth,DC=local"; New-ADUSer -Name "Bobette" -SamAccountName "bobette" -Path "OU=PowershellUsers,DC=elizabeth,DC=local"`
  - This creates a new AD OU under the domain elizabeth.local named "Powershell Users," and then creates a new AD user named Bobette in that new OU
 
+I was having some trouble with this, but I think that's because I forgot to run Powershell as an Administrator. That and it was possible I was passing parameters that I didn't totally understand and that may have been causing issues.
+
 ### PSSession Error
 
 In order to enable PSSession on WKS02 I had to run a command on the workstation to explicitly allow this:
