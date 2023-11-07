@@ -21,7 +21,7 @@ Then make a new user:
 ### IP address and hostname
 
 `nmtui`
- - IP to **10.0.5.10/24**
+ - IP to **10.0.5.20/24**
  - Default Gateway **10.0.5.2/24**
  - DNS to **10.0.5.6/24**
  - hostname to **blog01-elizabeth**
