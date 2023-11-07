@@ -85,8 +85,8 @@ Remove the current /var/www/html to make it easier to put wordpress there
 `mysql -u root`
 
 In MySQL prompt:
- - CREATE DATABASE [something];
- - GRANT ALL ON [something].* to 'username'@localhost identified by 'apassword';
+ - CREATE DATABASE echadbourne;
+ - GRANT ALL ON echadbourne.* to 'username'@localhost identified by 'apassword';
  - FLUSH PRIVILEGES;
  - exit;
 
