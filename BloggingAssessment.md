@@ -38,10 +38,6 @@ Change "Permit root login" from yes to no
 
 `systemctl reload sshd`
 
-### Overall Sources
-https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-on-centos-7
-https://www.digitalocean.com/community/tutorials/initial-server-setup-with-centos-7
-
 ## Wordpress Installation Prep
 
 I'm doing this in a slightly different way than the tutorial, but it should have the same result
@@ -119,3 +115,11 @@ Proof:
  - `realm list`
 
 *Also check the DNS records in AD to make sure it was properly joined*
+
+
+## Overall Sources
+
+Sources not from class materials:
+
+https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-on-centos-7
+https://www.digitalocean.com/community/tutorials/initial-server-setup-with-centos-7
