@@ -32,6 +32,8 @@ Then make a new user:
 
 `nano /etc/ssh/sshd_config`
 
+*If nano doesn't work install with: `yum install -y nano`*
+
 Change "Permit root login" from yes to no
 
 `systemctl reload sshd`
@@ -74,7 +76,7 @@ I just want to restart httpd one more time before we install Wordpress:
 `systemctl restart httpd`
 
 ## Wordpress (Finally)
-* `yum install -y wget unzip nano` - needed to get everything we need
+* `yum install -y wget unzip` - needed to get everything we need
 * `wget https://wordpress.org/latest.zip`
 * `unzip latest.zip`
 
