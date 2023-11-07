@@ -1,19 +1,34 @@
 ## First Steps
 
-Always set up the basic stuff first:
+Order of Operations:
 1. New local user
 2. Update the ip address and hostname - nmtui
-3. Install software of choice - wordpress
+3. Disable root SSH
+4. Install software of choice - wordpress (there are many steps to this so they aren't listed)
+5. Domain Join
+
+### New Local User
+
+First reset the root user password with `passwd` (as root)
+
+Then make a new user: 
+ - `useradd elizabeth.chadbourne`
+ - `passwd elizabeth.chadbourne`
+ - `usermod -aG wheel elizabeth.chadbourne`
+
+*Log out and log back in as elizabeth.chadbourne*
 
 ### IP address and hostname
 
 `nmtui`
- - IP to **10.0.5.10**
+ - IP to **10.0.5.10/24**
+ - Default Gateway **10.0.5.2/24**
+ - DNS to **10.0.5.6/24**
  - hostname to **web02-elizabeth**
 
 `systemctl restart network`
 
-### Disable SSH
+### Disable root SSH
 
 `nano /etc/ssh/sshd_config`
 
