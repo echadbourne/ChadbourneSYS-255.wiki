@@ -24,7 +24,7 @@ Then make a new user:
  - IP to **10.0.5.10/24**
  - Default Gateway **10.0.5.2/24**
  - DNS to **10.0.5.6/24**
- - hostname to **web02-elizabeth**
+ - hostname to **blog01-elizabeth**
 
 `systemctl restart network`
 
