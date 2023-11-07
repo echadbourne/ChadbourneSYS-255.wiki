@@ -7,9 +7,11 @@ Always set up the basic stuff first:
 
 ### IP address and hostname
 
-nmtui
+`nmtui`
  - IP to **10.0.5.10**
  - hostname to **web02-elizabeth**
+
+`systemctl restart network`
 
 ### Disable SSH
 
