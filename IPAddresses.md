@@ -2,7 +2,7 @@
 
  - Default Gateway: 10.0.5.2
  - DHCP Server: 10.0.5.8
- - DNS Server: 10.0.5.6
+ - DNS/AD Server: 10.0.5.6
 
 WKS - DHCP Assigned, 10.0.5.150
 
