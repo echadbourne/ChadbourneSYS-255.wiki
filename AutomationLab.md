@@ -18,10 +18,24 @@ Make a keypair with `ssh-keygen`
 Copy the key to clone2 and clone3 with `ssh-copy-id elizabeth.chadbourne@clone2`/@clone 3
  - Log in with ssh to check that it worked
 
-## SSH Agent
+### SSH Agent
 
 You can cache the password using ssh-agent
 
-*Note: for this section only, apostrophes (') will represent back-ticks (`)
+*Note: for this section only, apostrophes (') will represent back-ticks (`)*
 
-`
+`eval 'ssh-agent'` - load ssh-agent
+
+`ssh-add -t 1h` - caches for 1 hour (1h)
+
+### /etc/sudoers
+
+On both clone2 and clone3 edit the config file /etc/sudoers so the line "%wheel ALL=(ALL) NOPASSWD: ALL" is uncommented
+
+### Back to PSSH
+
+Make a pssh hosts file containing clone2 and clone3:
+ - elizabeth.chadbourne@clone2
+ - elizabeth.chadbourne@clone3
+
+`pssh -i -h [host filename] [command(s)]`
