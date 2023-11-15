@@ -46,3 +46,9 @@ Install ansible with `sudo yum install ansible -y`
 
 Run the following to ping all the hosts in the hosts file (as a test):
  - `ansible all -i hosts -m ping`
+
+You can run a command on all of the hosts in the hosts file with this command:
+ - `ansible all -i hosts -a "[command]"`
+
+You can run a playbook with the following command from the directory the playbook is in
+ - `ansible-playbook [playbookname] -i [host file including directory, like: ../hosts]`
