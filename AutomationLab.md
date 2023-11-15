@@ -39,3 +39,10 @@ Make a pssh hosts file containing clone2 and clone3:
  - elizabeth.chadbourne@clone3
 
 `pssh -i -h [host filename] [command(s)]`
+
+## Ansible
+
+Install ansible with `sudo yum install ansible -y`
+
+Run the following to ping all the hosts in the hosts file (as a test):
+ - `ansible all -i hosts -m ping`
