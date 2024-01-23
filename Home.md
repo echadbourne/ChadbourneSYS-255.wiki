@@ -20,4 +20,4 @@ Labs:
  - [[Lab 08 - Apache Web Services|Lab08Apache]]
  - [[Lab 09 - Bash|Lab09Bash]]
  - [[Lab 10 - Powershell|Lab10Powershell]]
- - [[Lab 11 - AD Automation|Lab11Automation]]
+ - [[Lab 12 - AD Automation|Lab12Automation]]
