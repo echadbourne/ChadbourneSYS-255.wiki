@@ -3,12 +3,12 @@ Welcome to Elizabeth Chadbourne's SYS-255 (Sysadmin And Net Services) wiki. Tabl
 Resources:
  - [[IP Addresses|IPAddresses]]
  - [[Securing SSH|Lab04EXTRASecuringSSH]]
- - [[Linux File Permissions|Lab04EXTRA-LinuxFilePerms]]
+ - [[Linux File Permissions|Lab04EXTRALinuxFilePerms]]
 
 Assesments:
  - [[Midterm Assessment|AssessmentAttackPlan]]
  - [[Final-ish Assessment (Blog)|BloggingAssessment]]
- - [[DHCP Server Fix|DHCPServerCore]]
+ - [[DHCP Server Fix|DHCPWindowsServerCore]]
 
 Labs:
  - [[Lab 01 - Prep|Lab01VirtualEnvironment]]
